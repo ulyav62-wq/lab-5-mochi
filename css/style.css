@@ -1,0 +1,111 @@
+:root {
+  --pink: #f8d7dc;
+  --green: #cfe3cf;
+  --milk: #fdfbf6;
+  --text: #4a3f3d;
+  --accent: #a8c3a0;
+  --card-bg: #fff;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.7;
+  margin: 0;
+  background-color: var(--milk);
+  color: var(--text);
+}
+
+.container {
+  max-width: 768px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  color: var(--text);
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Карточки для секций — чтобы было аккуратно и не «сливалось» */
+.card {
+  background: var(--card-bg);
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(74, 63, 61, 0.08);
+  margin-bottom: 24px;
+  border-left: 5px solid var(--pink);
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--text);
+  font-size: 1.5rem;
+}
+
+ul, ol {
+  padding-left: 24px;
+  margin: 16px 0;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Фото: теперь оно «воздушное», не давит на текст */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 24px auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(74, 63, 61, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 32px rgba(74, 63, 61, 0.2);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--pink);
+  color: #888;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 16px;
+    padding: 16px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}

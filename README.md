@@ -7,4 +7,4 @@
 Сайт-рецепт моти: ингредиенты, шаги, советы.  
 Структура: index.html, css/style.css, images/, README.md.
 
-Ссылка на сайт: 
+Ссылка на сайт: https://ulyav62-wq.github.io/lab-5-mochi

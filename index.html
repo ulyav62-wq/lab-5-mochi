@@ -1,56 +1,210 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Моти — японский десерт | Рецепт</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моти — японский десерт</title>
+  <style>
+    :root {
+      --pink: #f8d7dc;
+      --green: #cfe3cf;
+      --milk: #fdfbf6;
+      --text: #4a3f3d;
+      --accent: #a8c3a0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      background-color: var(--milk);
+      color: var(--text);
+      padding: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* --- HEADER --- */
+    header {
+      text-align: center;
+      padding: 40px 0;
+      border-bottom: 1px solid var(--pink);
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: var(--text);
+      letter-spacing: -1px;
+    }
+
+    .subtitle {
+      margin-top: 10px;
+      color: var(--accent);
+      font-size: 1.1rem;
+      font-weight: 500;
+    }
+
+    /* --- NAV (НАВИГАЦИЯ - ЭТОГО НЕ ХВАТАЛО) --- */
+    nav {
+      text-align: center;
+      margin-bottom: 30px;
+      padding: 10px 0;
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 12px;
+      backdrop-filter: blur(5px);
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 15px;
+      padding: 8px 12px;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: var(--pink);
+      color: var(--text);
+    }
+
+    /* --- MAIN & CARDS --- */
+    main {
+      padding-bottom: 40px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 24px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(74, 63, 61, 0.08);
+      margin-bottom: 24px;
+      border-left: 5px solid var(--pink);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--text);
+      font-size: 1.5rem;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    ul, ol {
+      padding-left: 24px;
+      margin: 16px 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto 24px auto;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(74, 63, 61, 0.15);
+      transition: transform 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--pink);
+      color: #888;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
+    
+    <!-- HEADER: Название и краткая инфа -->
     <header>
-        <h1>Моти — нежный японский десерт</h1>
-        <p>Классический рецепт с клубникой и кремом</p>
+      <h1>Моти</h1>
+      <p class="subtitle">Традиционный японский десерт из клейкого риса</p>
     </header>
 
+    <!-- NAV: Навигация по разделам (ОБЯЗАТЕЛЬНО ПО ТЗ) -->
+    <nav>
+      <a href="#description">Описание</a>
+      <a href="#ingredients">Ингредиенты</a>
+      <a href="#cooking">Приготовление</a>
+      <a href="#tips">Советы</a>
+    </nav>
+
     <main>
-        <section>
-            <h2>О десерте</h2>
-            <p>Моти — это традиционные японские сладости из клейкой рисовой муки. Они отличаются мягкой, тягучей текстурой и нежным вкусом.</p>
-        </section>
+      
+      <!-- Описание блюда -->
+      <section id="description" class="card">
+        <h2>Что это за блюдо?</h2>
+        <p>Моти — японская сладость из клейкого рисового теста мотигомэ с начинкой. Тесто получается мягким и тягучим, а начинка бывает самой разной: паста из бобов адзуки, матча, мороженое или фрукты.</p>
+        <img src="images/mochi.png" alt="Нежные моти пастельных оттенков">
+      </section>
 
-        <section>
-            <h2>Ингредиенты</h2>
-            <ul>
-                <li>Рисовая мука (мотигомэ) — 150 г</li>
-                <li>Вода — 250 мл</li>
-                <li>Сахар — 100 г</li>
-                <li>Кукурузный крахмал — для обсыпки</li>
-                <li>Клубника — 100 г</li>
-                <li>Крем (по желанию) — 150 г</li>
-            </ul>
-        </section>
+      <!-- Ингредиенты -->
+      <section id="ingredients" class="card">
+        <h2>Ингредиенты</h2>
+        <ul>
+          <li>Рисовая мука мотигомэ — 200 г</li>
+          <li>Сахар — 80 г</li>
+          <li>Вода — 250 мл</li>
+          <li>Крахмал (для обсыпки) — 50 г</li>
+          <li>Начинка по вкусу: паста адзуки, мороженое, фрукты</li>
+        </ul>
+      </section>
 
-        <section>
-            <h2>Пошаговый рецепт</h2>
-            <ol>
-                <li>Смешайте рисовую муку, сахар и воду в миске до однородности.</li>
-                <li>Накройте миску плёнкой и готовьте в микроволновке 2 минуты при 800 Вт.</li>
-                <li>Тщательно перемешайте и готовьте ещё 1–2 минуты.</li>
-                <li>Посыпьте рабочую поверхность крахмалом и выложите тесто.</li>
-                <li>Разделите тесто на части, добавьте начинку и сформируйте шарики.</li>
-                <li>Подавайте охлаждёнными.</li>
-            </ol>
-        </section>
+      <!-- Приготовление -->
+      <section id="cooking" class="card">
+        <h2>Приготовление</h2>
+        <ol>
+          <li>Смешай муку мотигомэ, сахар и воду до однородности.</li>
+          <li>Накрой миску плёнкой и поставь в микроволновку на 1 минуту.</li>
+          <li>Достань, перемешай и повтори ещё 2 раза по 1 минуте.</li>
+          <li>Тесто должно стать полупрозрачным и тягучим.</li>
+          <li>Посыпь стол крахмалом, выложи тесто и дай остыть.</li>
+          <li>Раздели тесто на 8 частей, раскатай каждую в лепёшку.</li>
+          <li>Положи начинку в центр и защипни края.</li>
+          <li>Посыпь моти крахмалом, чтобы не липли к рукам.</li>
+        </ol>
+      </section>
+
+      <!-- Советы -->
+      <section id="tips" class="card">
+        <h2>Советы</h2>
+        <ul>
+          <li>Тесто очень горячее — работай аккуратно.</li>
+          <li>Готовые моти лучше есть в день приготовления.</li>
+          <li>Храни в холодильнике, накрыв плёнкой, чтобы не заветрились.</li>
+        </ul>
+      </section>
+
     </main>
 
-    <aside>
-        <h3>Советы</h3>
-        <p>Тесто очень липкое — работайте в перчатках или смачивайте руки водой. Моти лучше есть сразу или хранить в холодильнике не более суток.</p>
-    </aside>
-
     <footer>
-        <p>&copy; 2024 Рецепт моти. Лабораторная работа №5</p>
+      <p>Лабораторная работа №5 · <a href="#">GitHub</a></p>
     </footer>
+  </div>
 </body>
 </html>
-
