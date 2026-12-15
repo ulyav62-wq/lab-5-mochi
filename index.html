@@ -4,12 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Моти — японский десерт | Вкус Дома</title>
-  <!-- Подключение внешнего CSS -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- HEADER: название и краткая информация -->
+  <!-- HEADER -->
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="#">
@@ -30,22 +29,22 @@
     </div>
   </header>
 
-  <!-- NAV: навигация по разделам страницы -->
+  <!-- NAV -->
   <nav class="main-nav" aria-label="Основная навигация">
     <div class="container">
       <ul>
         <li><a href="#">Главная</a></li>
         <li><a href="#">Рецепты</a></li>
         <li><a href="#" class="active">Десерты</a></li>
-        <li><a href="#">Японская кухня</a></li>
-        <li><a href="#">Кухни мира</a></li>
-        <li><a href="#">Книга рецептов</a></li>
+        <li><a href="#">Завтраки</a></li>
+        <li><a href="#">Обеды</a></li>
+        <li><a href="#">Ужины</a></li>
+        <li><a href="#">Контакты</a></li>
       </ul>
     </div>
   </nav>
 
   <div class="container">
-    <!-- Хлебные крошки -->
     <p class="breadcrumbs">
       <a href="#">Главная</a> / <a href="#">Рецепты</a> / <a href="#">Десерты</a> / <span>Моти</span>
     </p>
@@ -53,7 +52,7 @@
 
   <div class="container layout">
 
-    <!-- MAIN: основное содержимое рецепта -->
+    <!-- MAIN -->
     <main>
       <article>
 
@@ -87,154 +86,150 @@
           <img class="hero-img" src="images/mochi.png" alt="Нежные моти пастельных оттенков">
         </section>
 
-        <!-- Ингредиенты -->
-        <section id="ingredients" class="card" aria-labelledby="ing-title">
-          <h2 id="ing-title">🧺 Ингредиенты <span class="badge-count">6 шт.</span></h2>
-          <div class="ingredients-grid">
-            <div class="ingredient">
-              <span class="ingredient__icon">🍚</span>
-              <span>
-                <span class="ingredient__name">Мука мотигомэ</span><br>
-                <span class="ingredient__amount">200 г</span>
-              </span>
+        <!-- Ингредиенты и приготовление: две колонки -->
+        <div class="recipe-columns">
+          <section id="ingredients" class="card" aria-labelledby="ing-title">
+            <h2 id="ing-title">🧺 Ингредиенты <span class="badge-count">6 шт.</span></h2>
+            <div class="ingredients-grid">
+              <div class="ingredient">
+                <span class="ingredient__icon">🍚</span>
+                <span>
+                  <span class="ingredient__name">Мука мотигомэ</span><br>
+                  <span class="ingredient__amount">200 г</span>
+                </span>
+              </div>
+              <div class="ingredient">
+                <span class="ingredient__icon">🧂</span>
+                <span>
+                  <span class="ingredient__name">Сахар</span><br>
+                  <span class="ingredient__amount">80 г</span>
+                </span>
+              </div>
+              <div class="ingredient">
+                <span class="ingredient__icon">💧</span>
+                <span>
+                  <span class="ingredient__name">Вода</span><br>
+                  <span class="ingredient__amount">250 мл</span>
+                </span>
+              </div>
+              <div class="ingredient">
+                <span class="ingredient__icon">🌽</span>
+                <span>
+                  <span class="ingredient__name">Крахмал</span><br>
+                  <span class="ingredient__amount">50 г</span>
+                </span>
+              </div>
+              <div class="ingredient">
+                <span class="ingredient__icon">🫘</span>
+                <span>
+                  <span class="ingredient__name">Паста адзуки</span><br>
+                  <span class="ingredient__amount">200 г</span>
+                </span>
+              </div>
+              <div class="ingredient">
+                <span class="ingredient__icon">🍓</span>
+                <span>
+                  <span class="ingredient__name">Фрукты / мороженое</span><br>
+                  <span class="ingredient__amount">по вкусу</span>
+                </span>
+              </div>
             </div>
-            <div class="ingredient">
-              <span class="ingredient__icon">🧂</span>
-              <span>
-                <span class="ingredient__name">Сахар</span><br>
-                <span class="ingredient__amount">80 г</span>
-              </span>
-            </div>
-            <div class="ingredient">
-              <span class="ingredient__icon">💧</span>
-              <span>
-                <span class="ingredient__name">Вода</span><br>
-                <span class="ingredient__amount">250 мл</span>
-              </span>
-            </div>
-            <div class="ingredient">
-              <span class="ingredient__icon">🌽</span>
-              <span>
-                <span class="ingredient__name">Крахмал</span><br>
-                <span class="ingredient__amount">50 г</span>
-              </span>
-            </div>
-            <div class="ingredient">
-              <span class="ingredient__icon">🫘</span>
-              <span>
-                <span class="ingredient__name">Паста адзуки</span><br>
-                <span class="ingredient__amount">200 г</span>
-              </span>
-            </div>
-            <div class="ingredient">
-              <span class="ingredient__icon">🍓</span>
-              <span>
-                <span class="ingredient__name">Фрукты / мороженое</span><br>
-                <span class="ingredient__amount">по вкусу</span>
-              </span>
-            </div>
-          </div>
-          <a class="all-ingredients" href="#">Все ингредиенты →</a>
-        </section>
+          </section>
 
-        <!-- Приготовление -->
-        <section id="cooking" class="card" aria-labelledby="steps-title">
-          <h2 id="steps-title">👨‍🍳 Приготовление <span class="badge-count">8 шагов</span></h2>
+          <section id="cooking" class="card" aria-labelledby="steps-title">
+            <h2 id="steps-title">👨‍🍳 Приготовление <span class="badge-count">8 шагов</span></h2>
 
-          <div class="step">
-            <span class="step__num">1</span>
-            <span class="step__img">🥣</span>
-            <p><b>Обводка кулинара:</b> подготовьте все ингредиенты и посуду — глубокую миску, ложку и плёнку.</p>
-          </div>
-          <div class="step">
-            <span class="step__num">2</span>
-            <span class="step__img">🥄</span>
-            <p>Смешайте муку мотигомэ, сахар и воду до однородности без комочков.</p>
-          </div>
-          <div class="step">
-            <span class="step__num">3</span>
-            <span class="step__img">🔥</span>
-            <p>Накройте миску плёнкой и поставьте в микроволновку на 1 минуту.</p>
-          </div>
-          <div class="step">
-            <span class="step__num">4</span>
-            <span class="step__img">🔄</span>
-            <p>Достаньте, перемешайте и повторите ещё 2 раза по 1 минуте — тесто должно стать полупрозрачным и тягучим.</p>
-          </div>
-          <div class="step">
-            <span class="step__num">5</span>
-            <span class="step__img">❄️</span>
-            <p>Посыпьте стол крахмалом, выложите тесто и дайте ему остыть.</p>
-          </div>
-          <div class="step">
-            <span class="step__num">6</span>
-            <span class="step__img">✂️</span>
-            <p>Разделите тесто на 8 равных частей и раскатайте каждую в лепёшку.</p>
-          </div>
-          <div class="step">
-            <span class="step__num">7</span>
-            <span class="step__img">🍡</span>
-            <p>Положите начинку в центр лепёшки и защипните края.</p>
-          </div>
-          <div class="step">
-            <span class="step__num">8</span>
-            <span class="step__img">✨</span>
-            <p>Посыпьте готовые моти крахмалом, чтобы они не липли к рукам.</p>
-          </div>
-        </section>
+            <div class="step">
+              <span class="step__num">1</span>
+              <p>Подготовьте ингредиенты: миску, ложку, плёнку и весы.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">2</span>
+              <p>Смешайте муку мотигомэ, сахар и воду до однородности без комочков.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">3</span>
+              <p>Накройте миску плёнкой и поставьте в микроволновку на 1 минуту.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">4</span>
+              <p>Достаньте, перемешайте и повторите ещё 2 раза по 1 минуте — тесто должно стать полупрозрачным и тягучим.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">5</span>
+              <p>Посыпьте стол крахмалом, выложите тесто и дайте ему остыть.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">6</span>
+              <p>Разделите тесто на 8 равных частей и раскатайте каждую в лепёшку.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">7</span>
+              <p>Положите начинку в центр лепёшки и защипните края.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">8</span>
+              <p>Посыпьте готовые моти крахмалом, чтобы они не липли к рукам.</p>
+            </div>
+          </section>
+        </div>
 
-        <!-- Пищевая ценность -->
-        <section class="card" aria-labelledby="nutrition-title">
-          <h2 id="nutrition-title">📊 Пищевая ценность <span class="badge-count">на 100 г</span></h2>
-          <div class="nutrition-grid">
-            <div class="nutrition-item">
-              <div class="value">🔥 218</div>
-              <div class="label">ккал</div>
+        <!-- Пищевая ценность и советы: две колонки -->
+        <div class="recipe-columns">
+          <section class="card" aria-labelledby="nutrition-title">
+            <h2 id="nutrition-title">📊 Пищевая ценность <span class="badge-count">на 100 г</span></h2>
+            <div class="nutrition-grid">
+              <div class="nutrition-item">
+                <div class="value">218</div>
+                <div class="label">ккал</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="value">3 г</div>
+                <div class="label">белки</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="value">0,4 г</div>
+                <div class="label">жиры</div>
+              </div>
+              <div class="nutrition-item">
+                <div class="value">50 г</div>
+                <div class="label">углеводы</div>
+              </div>
             </div>
-            <div class="nutrition-item">
-              <div class="value">🥩 3 г</div>
-              <div class="label">белки</div>
-            </div>
-            <div class="nutrition-item">
-              <div class="value">🧈 0,4 г</div>
-              <div class="label">жиры</div>
-            </div>
-            <div class="nutrition-item">
-              <div class="value">🍞 50 г</div>
-              <div class="label">углеводы</div>
-            </div>
-          </div>
-        </section>
+          </section>
+
+          <section class="card" aria-labelledby="tips-title">
+            <h2 id="tips-title">💡 Советы кулинара</h2>
+            <ul class="tips-list">
+              <li>Тесто очень горячее — работайте аккуратно.</li>
+              <li>Готовые моти лучше есть в день приготовления.</li>
+              <li>Храните в холодильнике под плёнкой, чтобы не заветрились.</li>
+            </ul>
+          </section>
+        </div>
 
         <!-- Похожие рецепты -->
         <section class="card" aria-labelledby="similar-title">
-          <h2 id="similar-title">🍚 Похожие рецепты</h2>
+          <h2 id="similar-title">🍚 Похожие рецепты <span class="badge-count">3</span></h2>
           <div class="similar-grid">
             <a class="similar-card" href="#">
-              <div class="similar-card__img" style="background: var(--green);">🍡</div>
+              <img class="similar-card__img" src="images/cake.png" alt="Капкейки с ванильным кремом">
               <div class="similar-card__body">
-                <p class="similar-card__title">Дайфуку с адзуки</p>
-                <p class="similar-card__meta">⏱ 40 мин · средняя</p>
+                <p class="similar-card__title">Капкейки с кремом</p>
+                <p class="similar-card__meta">⏱ 45 мин · средняя</p>
               </div>
             </a>
             <a class="similar-card" href="#">
-              <div class="similar-card__img" style="background: var(--pink);">🍦</div>
+              <img class="similar-card__img" src="images/choco.png" alt="Шоколадный ганаш">
               <div class="similar-card__body">
-                <p class="similar-card__title">Моти-мороженое</p>
-                <p class="similar-card__meta">⏱ 50 мин · средняя</p>
+                <p class="similar-card__title">Шоколадный ганаш</p>
+                <p class="similar-card__meta">⏱ 20 мин · легко</p>
               </div>
             </a>
             <a class="similar-card" href="#">
-              <div class="similar-card__img" style="background: var(--green);">🥮</div>
+              <img class="similar-card__img" src="images/cream.png" alt="Мороженое в рожках">
               <div class="similar-card__body">
-                <p class="similar-card__title">Дораяки с начинкой</p>
-                <p class="similar-card__meta">⏱ 35 мин · легко</p>
-              </div>
-            </a>
-            <a class="similar-card" href="#">
-              <div class="similar-card__img" style="background: var(--pink);">🍮</div>
-              <div class="similar-card__body">
-                <p class="similar-card__title">Пудинг матча</p>
+                <p class="similar-card__title">Мороженое с матча</p>
                 <p class="similar-card__meta">⏱ 30 мин · легко</p>
               </div>
             </a>
@@ -273,7 +268,7 @@
       </article>
     </main>
 
-    <!-- БОКОВАЯ ПАНЕЛЬ -->
+    <!-- SIDEBAR -->
     <aside class="sidebar" aria-label="Краткая информация">
 
       <div class="info-card">
@@ -303,15 +298,7 @@
           <span class="label">Кухня</span>
           <span class="value">Японская</span>
         </div>
-      </div>
-
-      <div class="info-card">
-        <h3>💡 Советы кулинара</h3>
-        <ul class="tips-list">
-          <li>Тесто очень горячее — работайте аккуратно.</li>
-          <li>Готовые моти лучше есть в день приготовления.</li>
-          <li>Храните в холодильнике под плёнкой, чтобы не заветрились.</li>
-        </ul>
+        <a class="save-btn" href="#">🔖 Сохранить рецепт</a>
       </div>
 
     </aside>
@@ -323,7 +310,7 @@
       <div class="footer-grid">
         <div>
           <h4>🍡 Вкус Дома</h4>
-          <p style="margin:0; color: var(--muted);">
+          <p class="footer-about">
             Домашние рецепты с душой: от простых десертов до блюд мировых кухонь.
           </p>
         </div>
@@ -336,11 +323,11 @@
           </ul>
         </div>
         <div>
-          <h4>Популярное</h4>
+          <h4>Популярные рецепты</h4>
           <ul>
             <li><a href="#">Моти</a></li>
-            <li><a href="#">Дайфуку</a></li>
-            <li><a href="#">Дораяки</a></li>
+            <li><a href="#">Капкейки</a></li>
+            <li><a href="#">Мороженое</a></li>
           </ul>
         </div>
         <div>
