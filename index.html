@@ -3,208 +3,358 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Моти — японский десерт</title>
-  <style>
-    :root {
-      --pink: #f8d7dc;
-      --green: #cfe3cf;
-      --milk: #fdfbf6;
-      --text: #4a3f3d;
-      --accent: #a8c3a0;
-    }
-
-    body {
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.7;
-      margin: 0;
-      background-color: var(--milk);
-      color: var(--text);
-      padding: 0;
-    }
-
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-
-    /* --- HEADER --- */
-    header {
-      text-align: center;
-      padding: 40px 0;
-      border-bottom: 1px solid var(--pink);
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: 2.5rem;
-      color: var(--text);
-      letter-spacing: -1px;
-    }
-
-    .subtitle {
-      margin-top: 10px;
-      color: var(--accent);
-      font-size: 1.1rem;
-      font-weight: 500;
-    }
-
-    /* --- NAV (НАВИГАЦИЯ - ЭТОГО НЕ ХВАТАЛО) --- */
-    nav {
-      text-align: center;
-      margin-bottom: 30px;
-      padding: 10px 0;
-      background: rgba(255, 255, 255, 0.7);
-      border-radius: 12px;
-      backdrop-filter: blur(5px);
-    }
-
-    nav a {
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 600;
-      margin: 0 15px;
-      padding: 8px 12px;
-      border-radius: 20px;
-      transition: all 0.3s ease;
-    }
-
-    nav a:hover {
-      background-color: var(--pink);
-      color: var(--text);
-    }
-
-    /* --- MAIN & CARDS --- */
-    main {
-      padding-bottom: 40px;
-    }
-
-    .card {
-      background: #fff;
-      padding: 24px;
-      border-radius: 16px;
-      box-shadow: 0 4px 12px rgba(74, 63, 61, 0.08);
-      margin-bottom: 24px;
-      border-left: 5px solid var(--pink);
-    }
-
-    h2 {
-      margin-top: 0;
-      color: var(--text);
-      font-size: 1.5rem;
-      border-bottom: 1px solid #eee;
-      padding-bottom: 10px;
-    }
-
-    ul, ol {
-      padding-left: 24px;
-      margin: 16px 0;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    img {
-      max-width: 100%;
-      height: auto;
-      display: block;
-      margin: 0 auto 24px auto;
-      border-radius: 16px;
-      box-shadow: 0 8px 24px rgba(74, 63, 61, 0.15);
-      transition: transform 0.3s ease;
-    }
-
-    img:hover {
-      transform: scale(1.03);
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid var(--pink);
-      color: #888;
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      nav a {
-        display: block;
-        margin: 10px 0;
-      }
-    }
-  </style>
+  <title>Моти — японский десерт | Вкус Дома</title>
+  <!-- Подключение внешнего CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- HEADER: название и краткая информация -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <span class="logo__icon">🍡</span>
+        Вкус&nbsp;<span class="accent">Дома</span>
+      </a>
+
+      <form class="search-form" action="#">
+        <input type="text" placeholder="Введите название блюда или продукта" aria-label="Поиск рецептов">
+        <button type="submit">🔍</button>
+      </form>
+
+      <div class="header-links">
+        <a href="#">Избранное</a>
+        <a href="#">Войти</a>
+        <a href="#" class="btn-primary">Регистрация</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV: навигация по разделам страницы -->
+  <nav class="main-nav" aria-label="Основная навигация">
+    <div class="container">
+      <ul>
+        <li><a href="#">Главная</a></li>
+        <li><a href="#">Рецепты</a></li>
+        <li><a href="#" class="active">Десерты</a></li>
+        <li><a href="#">Японская кухня</a></li>
+        <li><a href="#">Кухни мира</a></li>
+        <li><a href="#">Книга рецептов</a></li>
+      </ul>
+    </div>
+  </nav>
+
   <div class="container">
-    
-    <!-- HEADER: Название и краткая инфа -->
-    <header>
-      <h1>Моти</h1>
-      <p class="subtitle">Традиционный японский десерт из клейкого риса</p>
-    </header>
+    <!-- Хлебные крошки -->
+    <p class="breadcrumbs">
+      <a href="#">Главная</a> / <a href="#">Рецепты</a> / <a href="#">Десерты</a> / <span>Моти</span>
+    </p>
+  </div>
 
-    <!-- NAV: Навигация по разделам (ОБЯЗАТЕЛЬНО ПО ТЗ) -->
-    <nav>
-      <a href="#description">Описание</a>
-      <a href="#ingredients">Ингредиенты</a>
-      <a href="#cooking">Приготовление</a>
-      <a href="#tips">Советы</a>
-    </nav>
+  <div class="container layout">
 
+    <!-- MAIN: основное содержимое рецепта -->
     <main>
-      
-      <!-- Описание блюда -->
-      <section id="description" class="card">
-        <h2>Что это за блюдо?</h2>
-        <p>Моти — японская сладость из клейкого рисового теста мотигомэ с начинкой. Тесто получается мягким и тягучим, а начинка бывает самой разной: паста из бобов адзуки, матча, мороженое или фрукты.</p>
-        <img src="images/mochi.png" alt="Нежные моти пастельных оттенков">
-      </section>
+      <article>
 
-      <!-- Ингредиенты -->
-      <section id="ingredients" class="card">
-        <h2>Ингредиенты</h2>
-        <ul>
-          <li>Рисовая мука мотигомэ — 200 г</li>
-          <li>Сахар — 80 г</li>
-          <li>Вода — 250 мл</li>
-          <li>Крахмал (для обсыпки) — 50 г</li>
-          <li>Начинка по вкусу: паста адзуки, мороженое, фрукты</li>
-        </ul>
-      </section>
+        <!-- Описание блюда -->
+        <section id="description" aria-labelledby="dish-title">
+          <h1 class="hero-title" id="dish-title">Моти с нежной начинкой</h1>
+          <p class="hero-text">
+            Моти — традиционный японский десерт из клейкого рисового теста мотигомэ.
+            Тесто получается мягким и тягучим, а начинка бывает самой разной:
+            паста из бобов адзуки, матча, мороженое или свежие фрукты.
+          </p>
 
-      <!-- Приготовление -->
-      <section id="cooking" class="card">
-        <h2>Приготовление</h2>
-        <ol>
-          <li>Смешай муку мотигомэ, сахар и воду до однородности.</li>
-          <li>Накрой миску плёнкой и поставь в микроволновку на 1 минуту.</li>
-          <li>Достань, перемешай и повтори ещё 2 раза по 1 минуте.</li>
-          <li>Тесто должно стать полупрозрачным и тягучим.</li>
-          <li>Посыпь стол крахмалом, выложи тесто и дай остыть.</li>
-          <li>Раздели тесто на 8 частей, раскатай каждую в лепёшку.</li>
-          <li>Положи начинку в центр и защипни края.</li>
-          <li>Посыпь моти крахмалом, чтобы не липли к рукам.</li>
-        </ol>
-      </section>
+          <div class="tags">
+            <span class="tag">Десерты</span>
+            <span class="tag">Тесто</span>
+            <span class="tag">Японская кухня</span>
+          </div>
 
-      <!-- Советы -->
-      <section id="tips" class="card">
-        <h2>Советы</h2>
-        <ul>
-          <li>Тесто очень горячее — работай аккуратно.</li>
-          <li>Готовые моти лучше есть в день приготовления.</li>
-          <li>Храни в холодильнике, накрыв плёнкой, чтобы не заветрились.</li>
-        </ul>
-      </section>
+          <div class="meta-row">
+            <span>⏱ Время: <b>30 минут</b></span>
+            <span>👥 Порции: <b>8 шт.</b></span>
+            <span>📊 Сложность: <b>средняя</b></span>
+            <span>👍 Рейтинг: <b>4.9 (127)</b></span>
+          </div>
 
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button">Приготовить</button>
+            <button class="btn btn-outline" type="button">🤍 В избранное</button>
+          </div>
+
+          <img class="hero-img" src="images/mochi.png" alt="Нежные моти пастельных оттенков">
+        </section>
+
+        <!-- Ингредиенты -->
+        <section id="ingredients" class="card" aria-labelledby="ing-title">
+          <h2 id="ing-title">🧺 Ингредиенты <span class="badge-count">6 шт.</span></h2>
+          <div class="ingredients-grid">
+            <div class="ingredient">
+              <span class="ingredient__icon">🍚</span>
+              <span>
+                <span class="ingredient__name">Мука мотигомэ</span><br>
+                <span class="ingredient__amount">200 г</span>
+              </span>
+            </div>
+            <div class="ingredient">
+              <span class="ingredient__icon">🧂</span>
+              <span>
+                <span class="ingredient__name">Сахар</span><br>
+                <span class="ingredient__amount">80 г</span>
+              </span>
+            </div>
+            <div class="ingredient">
+              <span class="ingredient__icon">💧</span>
+              <span>
+                <span class="ingredient__name">Вода</span><br>
+                <span class="ingredient__amount">250 мл</span>
+              </span>
+            </div>
+            <div class="ingredient">
+              <span class="ingredient__icon">🌽</span>
+              <span>
+                <span class="ingredient__name">Крахмал</span><br>
+                <span class="ingredient__amount">50 г</span>
+              </span>
+            </div>
+            <div class="ingredient">
+              <span class="ingredient__icon">🫘</span>
+              <span>
+                <span class="ingredient__name">Паста адзуки</span><br>
+                <span class="ingredient__amount">200 г</span>
+              </span>
+            </div>
+            <div class="ingredient">
+              <span class="ingredient__icon">🍓</span>
+              <span>
+                <span class="ingredient__name">Фрукты / мороженое</span><br>
+                <span class="ingredient__amount">по вкусу</span>
+              </span>
+            </div>
+          </div>
+          <a class="all-ingredients" href="#">Все ингредиенты →</a>
+        </section>
+
+        <!-- Приготовление -->
+        <section id="cooking" class="card" aria-labelledby="steps-title">
+          <h2 id="steps-title">👨‍🍳 Приготовление <span class="badge-count">8 шагов</span></h2>
+
+          <div class="step">
+            <span class="step__num">1</span>
+            <span class="step__img">🥣</span>
+            <p><b>Обводка кулинара:</b> подготовьте все ингредиенты и посуду — глубокую миску, ложку и плёнку.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">2</span>
+            <span class="step__img">🥄</span>
+            <p>Смешайте муку мотигомэ, сахар и воду до однородности без комочков.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">3</span>
+            <span class="step__img">🔥</span>
+            <p>Накройте миску плёнкой и поставьте в микроволновку на 1 минуту.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">4</span>
+            <span class="step__img">🔄</span>
+            <p>Достаньте, перемешайте и повторите ещё 2 раза по 1 минуте — тесто должно стать полупрозрачным и тягучим.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">5</span>
+            <span class="step__img">❄️</span>
+            <p>Посыпьте стол крахмалом, выложите тесто и дайте ему остыть.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">6</span>
+            <span class="step__img">✂️</span>
+            <p>Разделите тесто на 8 равных частей и раскатайте каждую в лепёшку.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">7</span>
+            <span class="step__img">🍡</span>
+            <p>Положите начинку в центр лепёшки и защипните края.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">8</span>
+            <span class="step__img">✨</span>
+            <p>Посыпьте готовые моти крахмалом, чтобы они не липли к рукам.</p>
+          </div>
+        </section>
+
+        <!-- Пищевая ценность -->
+        <section class="card" aria-labelledby="nutrition-title">
+          <h2 id="nutrition-title">📊 Пищевая ценность <span class="badge-count">на 100 г</span></h2>
+          <div class="nutrition-grid">
+            <div class="nutrition-item">
+              <div class="value">🔥 218</div>
+              <div class="label">ккал</div>
+            </div>
+            <div class="nutrition-item">
+              <div class="value">🥩 3 г</div>
+              <div class="label">белки</div>
+            </div>
+            <div class="nutrition-item">
+              <div class="value">🧈 0,4 г</div>
+              <div class="label">жиры</div>
+            </div>
+            <div class="nutrition-item">
+              <div class="value">🍞 50 г</div>
+              <div class="label">углеводы</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Похожие рецепты -->
+        <section class="card" aria-labelledby="similar-title">
+          <h2 id="similar-title">🍚 Похожие рецепты</h2>
+          <div class="similar-grid">
+            <a class="similar-card" href="#">
+              <div class="similar-card__img" style="background: var(--green);">🍡</div>
+              <div class="similar-card__body">
+                <p class="similar-card__title">Дайфуку с адзуки</p>
+                <p class="similar-card__meta">⏱ 40 мин · средняя</p>
+              </div>
+            </a>
+            <a class="similar-card" href="#">
+              <div class="similar-card__img" style="background: var(--pink);">🍦</div>
+              <div class="similar-card__body">
+                <p class="similar-card__title">Моти-мороженое</p>
+                <p class="similar-card__meta">⏱ 50 мин · средняя</p>
+              </div>
+            </a>
+            <a class="similar-card" href="#">
+              <div class="similar-card__img" style="background: var(--green);">🥮</div>
+              <div class="similar-card__body">
+                <p class="similar-card__title">Дораяки с начинкой</p>
+                <p class="similar-card__meta">⏱ 35 мин · легко</p>
+              </div>
+            </a>
+            <a class="similar-card" href="#">
+              <div class="similar-card__img" style="background: var(--pink);">🍮</div>
+              <div class="similar-card__body">
+                <p class="similar-card__title">Пудинг матча</p>
+                <p class="similar-card__meta">⏱ 30 мин · легко</p>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section class="card" aria-labelledby="reviews-title">
+          <h2 id="reviews-title">💬 Отзывы <span class="badge-count">2</span></h2>
+
+          <article class="review">
+            <span class="review__avatar pink">АН</span>
+            <div>
+              <span class="review__name">Анна Чепурко</span>
+              <span class="review__date"> · 3 декабря 2026</span><br>
+              <span class="review__stars">★★★★★</span>
+              <p>Готовила с детьми — получилось с первого раза! Тесто действительно тягучее, как в японских кафе.</p>
+            </div>
+          </article>
+
+          <article class="review">
+            <span class="review__avatar green">ЕС</span>
+            <div>
+              <span class="review__name">Елена Смирнова</span>
+              <span class="review__date"> · 5 декабря 2026</span><br>
+              <span class="review__stars">★★★★☆</span>
+              <p>Отличный рецепт. Единственное — крахмала лучше не жалеть, иначе тесто липнет к рукам.</p>
+            </div>
+          </article>
+
+          <div class="hero-actions" style="margin-top: 18px; margin-bottom: 0;">
+            <button class="btn btn-primary" type="button">Оставить отзыв</button>
+          </div>
+        </section>
+
+      </article>
     </main>
 
-    <footer>
-      <p>Лабораторная работа №5 · <a href="#">GitHub</a></p>
-    </footer>
+    <!-- БОКОВАЯ ПАНЕЛЬ -->
+    <aside class="sidebar" aria-label="Краткая информация">
+
+      <div class="info-card">
+        <h3>⚡ Краткая информация</h3>
+        <div class="info-row">
+          <span class="icon">⏱</span>
+          <span class="label">Время приготовления</span>
+          <span class="value">30 минут</span>
+        </div>
+        <div class="info-row">
+          <span class="icon">👥</span>
+          <span class="label">Порции</span>
+          <span class="value">8 шт.</span>
+        </div>
+        <div class="info-row">
+          <span class="icon">📊</span>
+          <span class="label">Сложность</span>
+          <span class="value">Средняя</span>
+        </div>
+        <div class="info-row">
+          <span class="icon">🔥</span>
+          <span class="label">Калорийность</span>
+          <span class="value">218 ккал</span>
+        </div>
+        <div class="info-row">
+          <span class="icon">🌏</span>
+          <span class="label">Кухня</span>
+          <span class="value">Японская</span>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3>💡 Советы кулинара</h3>
+        <ul class="tips-list">
+          <li>Тесто очень горячее — работайте аккуратно.</li>
+          <li>Готовые моти лучше есть в день приготовления.</li>
+          <li>Храните в холодильнике под плёнкой, чтобы не заветрились.</li>
+        </ul>
+      </div>
+
+    </aside>
   </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>🍡 Вкус Дома</h4>
+          <p style="margin:0; color: var(--muted);">
+            Домашние рецепты с душой: от простых десертов до блюд мировых кухонь.
+          </p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Рецепты</a></li>
+            <li><a href="#">Десерты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Популярное</h4>
+          <ul>
+            <li><a href="#">Моти</a></li>
+            <li><a href="#">Дайфуку</a></li>
+            <li><a href="#">Дораяки</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>г. Йошкар-Ола</li>
+            <li><a href="mailto:info@vkusdoma.ru">info@vkusdoma.ru</a></li>
+            <li>Пн–Пт: 09:00–18:00</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Вкус Дома. Все права защищены. · Лабораторная работа №5</p>
+    </div>
+  </footer>
+
 </body>
 </html>
